@@ -1,0 +1,9 @@
+﻿  main.cpp
+C:\Users\User\Desktop\screenshot-discord-webhook\screenshot-discord-webhook\main.cpp(26,21): warning C4129: ' ': unrecognized character escape sequence
+  Generating code
+  2 of 308 functions ( 0.6%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  screenshot-discord-webhook.vcxproj -> C:\Users\User\Desktop\screenshot-discord-webhook\x64\Release\screenshot-discord-webhook.exe
+  C:\Users\User\Desktop\screenshot-discord-webhook\x64\Release\screenshot-discord-webhook.exe: message: deploying dependencies
